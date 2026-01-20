@@ -55,7 +55,11 @@ int main()
                 cout << "Wrong order.";
             }
             case 3:
-                cout << "Choose new numbers.";
+                cout << "How many numbers do you have? ";
+                cin >> n;
+                for(int i = 1; i <= n; i++){
+                    cout << "Number " << i << " = ";
+                    cin >> x;}
                 break;
             default:
                 cout << "";
@@ -66,3 +70,4 @@ int main()
 
     return 0;
 }
+
